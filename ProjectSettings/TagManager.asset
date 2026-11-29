@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - NPC
+  - StairRightUp
+  - StairLeftUp
+  - MiniMapPlayer
+  - NPC_MOVE
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Player
+  - Water
+  - UI
+  - MiniMapPlayer
+  - Spotlight
+  - NPC_Wall
+  - 
+  - Floor1
+  - Floor2
+  - Floor3
+  - Floor4
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Ground
+    uniqueID: 993144443
+    locked: 0
+  - name: Behind Objects?
+    uniqueID: 168741493
+    locked: 0
+  - name: Foreground / Objects
+    uniqueID: 2642503941
+    locked: 0
+  - name: Front Objects
+    uniqueID: 1417971771
+    locked: 0
+  - name: Front Front Objects
+    uniqueID: 859932833
+    locked: 0
+  - name: Front Front Front Objects
+    uniqueID: 1669643641
+    locked: 0
+  - name: SpotlightEffect
+    uniqueID: 3646202501
+    locked: 0
+  - name: ForMiniMap_Arrow
+    uniqueID: 4071148885
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  - Top
+  - Middle
+  - Bottom
+  m_MigratedRenderPipelines: []
